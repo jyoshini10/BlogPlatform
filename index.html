@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Blog Platform</h1>
+
+        <!-- Authentication -->
+        <div id="auth">
+            <h2>Register / Login</h2>
+            <input type="text" id="username" placeholder="Username">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="register()">Register</button>
+            <button onclick="login()">Login</button>
+            <p id="authMessage"></p>
+        </div>
+
+        <!-- Blog Section -->
+        <div id="blog" style="display:none;">
+            <h2>Welcome, <span id="currentUser"></span></h2>
+            <button onclick="logout()">Logout</button>
+
+            <h2>Create Blog Post</h2>
+            <input type="text" id="postTitle" placeholder="Post Title">
+            <textarea id="postContent" placeholder="Write your blog..."></textarea>
+            <button onclick="createPost()">Publish Post</button>
+
+            <h2>All Blog Posts</h2>
+            <div id="posts"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
